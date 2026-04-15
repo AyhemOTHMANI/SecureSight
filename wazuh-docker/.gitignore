@@ -1,0 +1,31 @@
+# === SECRETS ===
+.env
+*.pem
+*.key
+*.cert
+*.crt
+
+# === CERTIFICATS GÉNÉRÉS ===
+single-node/config/wazuh_indexer_ssl/
+multi-node/config/wazuh_indexer_ssl/
+
+# === DONNÉES DOCKER (trop lourdes) ===
+wazuh-data/
+wazuh-logs/
+*.log
+
+# === PYTHON ===
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# === OS ===
+.DS_Store
+Thumbs.db
+
+single-node/config/wazuh_indexer_ssl_certs/*.pem
+single-node/config/wazuh_indexer_ssl_certs/*.key
+multi-node/config/wazuh_indexer_ssl_certs/*.pem
+multi-node/config/wazuh_indexer_ssl_certs/*.key
+*.log
