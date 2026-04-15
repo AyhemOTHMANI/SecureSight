@@ -1,0 +1,31 @@
+# Secrets & certificates
+.env
+*.pem
+*.key
+*.cert
+*.crt
+
+# Generated certificates folders
+**/config/wazuh_indexer_ssl/
+**/config/wazuh_indexer_ssl_certs/
+
+# Docker volumes (large data)
+**/wazuh-indexer-data/
+**/n8n_data/
+**/shuffle-database/
+**/shuffle-files/
+**/wazuh-data/
+**/wazuh-logs/
+
+# Logs
+*.log
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS junk
+.DS_Store
+Thumbs.db
